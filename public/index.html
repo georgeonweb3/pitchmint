@@ -12,7 +12,7 @@ form{display:flex;gap:10px;flex-wrap:wrap;margin:28px 0}input{flex:1;min-width:2
 button{padding:16px 24px;border:0;border-radius:12px;background:var(--accent);color:#111;font-weight:800;font-size:16px;cursor:pointer}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:28px 0}
 .card{background:var(--card);border:1px solid #22304f;border-radius:16px;padding:22px}.card h3{margin-top:0}
-.price{font-size:36px;font-weight:900}.founding{color:var(--accent);font-weight:700}
+.price{font-size:36px;font-weight:900}.founding{color:var(--accent);font-weight:700}.eyebrow{color:var(--accent);font-weight:800;letter-spacing:.08em;text-transform:uppercase;font-size:13px;margin:0 0 14px}.lead{border:2px solid var(--accent)}.demoted{opacity:.72}.demoted .price{font-size:28px}.badge{display:inline-block;background:var(--accent);color:#111;font-weight:800;border-radius:999px;padding:4px 10px;font-size:13px}details{background:var(--card);border:1px solid #22304f;border-radius:12px;padding:16px 18px;margin:10px 0}summary{font-weight:800;cursor:pointer}
 #out{display:none;background:#fff;color:#111;border-radius:16px;padding:28px;margin-top:24px}
 #out pre{white-space:pre-wrap;background:#f3f5fa;padding:16px;border-radius:12px}
 .concept{background:var(--ink);color:#fff;border-radius:14px;padding:28px}.concept h2{font-size:34px;margin:0 0 10px}
@@ -20,22 +20,28 @@ button{padding:16px 24px;border:0;border-radius:12px;background:var(--accent);co
 small{color:#93a4c4}@media print{body{background:#fff}nav,.hero,form,#pricing,#how{display:none}#out{display:block!important}}
 </style></head><body><div class="wrap">
 <nav><div class="logo">Pitch<span>Mint</span></div><div><a href="#samples">Samples</a> · <a href="#pricing">Pricing</a></div></nav>
-<section class="hero"><h1>Stop pitching redesigns cold.<br>Send the redesign.</h1>
-<p class="sub">Paste a prospect's website. PitchMint scrapes it with Context.dev and builds a personalized pitch pack: homepage concept, before/after story, 5 conversion fixes, white-label PDF, and intro + follow-up emails. Built for freelance designers, Framer/Webflow devs, and small agencies.</p>
-<form id="f"><input id="url" placeholder="prospect-website.com" required><button>Generate free sample pitch</button></form>
-<small>Free sample uses public homepage content only. Verify every claim before sending. No fake testimonials, ever.</small>
+<section class="hero"><p class="eyebrow">For freelance designers and small agencies</p><h1>Stop pitching redesigns cold.<br>Send the redesign.</h1>
+<p class="sub">Paste a prospect's website and get a personalized redesign pitch you can send: homepage concept, before/after story, 5 conversion fixes, white-label PDF, and intro + follow-up emails.</p>
+<form id="f"><input id="url" placeholder="prospect-website.com" required><button>Generate my free pitch preview</button></form>
+<small>Free preview uses public homepage content only. Review every claim before sending. No invented testimonials.</small>
 <div id="out"></div></section>
 <section id="how"><h2>How it works</h2><div class="grid">
-<div class="card"><h3>1. Paste the URL</h3><p>Any outdated business homepage. PitchMint reads it via Context.dev scrape.</p></div>
+<div class="card"><h3>1. Paste the URL</h3><p>Any outdated business homepage. PitchMint reads its public content and finds the selling gaps.</p></div>
 <div class="card"><h3>2. Get the pitch pack</h3><p>Homepage concept, 5 conversion opportunities, outreach emails, shareable page.</p></div>
 <div class="card"><h3>3. Send proof, not promises</h3><p>White-label PDF under your brand. Print or save as PDF from the pack.</p></div></div></section>
 <section id="samples"><h2>Sample pitches</h2><div class="grid" id="sampleGrid"></div></section>
-<section id="pricing"><h2>Pricing</h2><p class="founding">Founding pricing for the first 10 customers.</p><div class="grid">
-<div class="card"><h3>Starter</h3><div class="price">$49</div><p>5 pitch packs</p><p><a href="https://whop.com/george-agbe/pitchmint-starter/">Buy Starter</a></p></div>
-<div class="card"><h3>Pro</h3><div class="price">$99</div><p>25 pitch packs · <s>$149</s> founding</p><p><a href="https://whop.com/george-agbe/pitchmint-pro/">Buy Pro</a></p></div>
-<div class="card"><h3>Agency</h3><div class="price">$199</div><p>75 pitch packs · <s>$299</s> founding</p><p><a href="https://whop.com/george-agbe/pitchmint-agency/">Buy Agency</a></p></div>
-<div class="card"><h3>Studio</h3><div class="price">$349</div><p>150 pitch packs · <s>$499</s> founding</p><p><a href="https://whop.com/george-agbe/pitchmint-studio/">Buy Studio</a></p></div>
-</div><p>Founding cohort checkout is live on Whop. Questions by email: <a href="mailto:georgeterlumun3@gmail.com?subject=PitchMint%20founding">georgeterlumun3@gmail.com</a></p></section>
+<section id="pricing"><h2>Pricing</h2><p class="founding">Start with Pro. Founder review included on your first 3 packs.</p><div class="grid">
+<div class="card demoted"><h3>Starter</h3><div class="price">$49</div><p>5 pitch packs</p><p><a href="https://whop.com/george-agbe/pitchmint-starter/">Buy Starter</a></p></div>
+<div class="card lead"><span class="badge">Recommended</span><h3>Pro</h3><div class="price">$99</div><p>25 pitch packs</p><p><b>Founder review on your first 3 packs</b> before you send them.</p><p><a href="https://whop.com/george-agbe/pitchmint-pro/">Buy Pro</a></p></div>
+<div class="card demoted"><h3>Agency</h3><div class="price">$199</div><p>75 pitch packs</p><p><a href="https://whop.com/george-agbe/pitchmint-agency/">Buy Agency</a></p></div>
+<div class="card demoted"><h3>Studio</h3><div class="price">$349</div><p>150 pitch packs</p><p><a href="https://whop.com/george-agbe/pitchmint-studio/">Buy Studio</a></p></div>
+</div><p>Checkout is live on Whop. Questions before you buy: <a href="mailto:georgeterlumun3@gmail.com?subject=PitchMint%20question">georgeterlumun3@gmail.com</a></p></section>
+<section id="faq"><h2>FAQ</h2>
+<details><summary>How do I get my packs after buying?</summary><p>Buy on Whop, then email <a href="mailto:georgeterlumun3@gmail.com?subject=PitchMint%20credits">georgeterlumun3@gmail.com</a> with the email you used for your Whop order. Your credits are activated manually within 24 hours.</p></details>
+<details><summary>What if a generation fails?</summary><p>Email support with the prospect URL. A failed generation is replaced, it does not eat your credit.</p></details>
+<details><summary>How does support work?</summary><p>Support is by email at <a href="mailto:georgeterlumun3@gmail.com?subject=PitchMint%20support">georgeterlumun3@gmail.com</a>.</p></details>
+<details><summary>What about refunds or credit expiry?</summary><p>Ask before you purchase if you are unsure. Email <a href="mailto:georgeterlumun3@gmail.com?subject=PitchMint%20before%20I%20buy">georgeterlumun3@gmail.com</a> and we will confirm in writing.</p></details>
+</section>
 <footer><small>PitchMint is a new product built Dec 2026 for Hackmas by Context.dev. Uses Context.dev scraping.</small></footer>
 </div><script>
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -53,7 +59,7 @@ document.getElementById("f").onsubmit=async e=>{e.preventDefault();
  const btn=e.target.querySelector("button");btn.textContent="Generating…";btn.disabled=true;
  try{const r=await fetch("/api/generate",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({url:document.getElementById("url").value})});
  const j=await r.json();if(!r.ok)throw new Error(j.error||r.status);render(j);}
- catch(err){alert("Could not generate: "+err.message)}finally{btn.textContent="Generate free sample pitch";btn.disabled=false}};
+ catch(err){alert("Could not generate: "+err.message)}finally{btn.textContent="Generate my free pitch preview";btn.disabled=false}};
 fetch("/samples.json").then(r=>r.json()).then(list=>{
  document.getElementById("sampleGrid").innerHTML=list.map((p,i)=>`<div class="card"><h3>${esc(p.brand)}</h3><p>${esc(p.domain)} · ${p.analysis.wordCount.toLocaleString()} words · ${esc(p.analysis.keywords.slice(0,3).join(", "))}</p><button data-i="${i}">View sample pack</button></div>`).join("");
  document.querySelectorAll("#sampleGrid button").forEach(b=>b.onclick=()=>render(list[b.dataset.i]));
