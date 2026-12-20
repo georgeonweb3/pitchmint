@@ -1,0 +1,78 @@
+{
+  "brand": "Berkshire Hathaway Inc.",
+  "domain": "berkshirehathaway.com",
+  "url": "https://www.berkshirehathaway.com",
+  "source": "sample from public homepage fetched 2026-12-20 (live packs scrape via Context.dev)",
+  "generatedAt": "2026-12-20T22:54:18.866Z",
+  "analysis": {
+    "wordCount": 26,
+    "headings": [
+      "BERKSHIRE HATHAWAY INC."
+    ],
+    "ctasFound": [
+      "call",
+      "quote"
+    ],
+    "pricesFound": [],
+    "keywords": [
+      "berkshire",
+      "hathaway",
+      "geico",
+      "free",
+      "insurance",
+      "rate",
+      "quote",
+      "call"
+    ]
+  },
+  "opportunities": [
+    {
+      "n": 1,
+      "t": "Almost no selling copy above the fold",
+      "d": "Only about 26 words of main content. There is no clear promise, proof, or next step for a first-time visitor."
+    },
+    {
+      "n": 2,
+      "t": "Weak page structure for scanning and SEO",
+      "d": "Only 1 heading(s) detected. Search engines and busy humans both need a clear hierarchy."
+    },
+    {
+      "n": 3,
+      "t": "Trust signals are buried",
+      "d": "Reviews, guarantees, credentials, and contact details should sit next to the offer, not at the bottom of the page."
+    },
+    {
+      "n": 4,
+      "t": "Mobile-first layout is missing",
+      "d": "Most first visits are on a phone. The redesign leads with one promise, one proof point, and one tap-to-act button."
+    },
+    {
+      "n": 5,
+      "t": "Add a lead magnet tied to the core offer",
+      "d": "A short guide or checklist around berkshire, hathaway, geico captures visitors who are not ready to buy today."
+    }
+  ],
+  "concept": {
+    "heroHeadline": "Berkshire Hathaway Inc., made easy to buy from.",
+    "heroSub": "Everything Berkshire Hathaway Inc. does best, in one clear page: berkshire, hathaway, geico. No hunting, no clutter, one obvious next step.",
+    "primaryCta": "Get a quote",
+    "sections": [
+      "Hero: one promise + proof + CTA",
+      "Best sellers / core services with prices",
+      "Why choose us: trust, guarantee, reviews",
+      "How it works in 3 steps",
+      "FAQ + contact with tap-to-call"
+    ],
+    "palette": [
+      "#0B1220 ink",
+      "#F5C518 accent",
+      "#FFFFFF surface",
+      "#E8EDF5 muted"
+    ]
+  },
+  "emails": {
+    "intro": "Subject: I mocked up a new homepage for Berkshire Hathaway Inc.\n\nHi Berkshire Hathaway Inc. team,\n\nI redesign websites for businesses like yours. Instead of sending a generic pitch, I built a quick concept for berkshirehathaway.com: a cleaner homepage that leads with your strongest offer (berkshire, hathaway, geico), puts prices and trust signals where buyers look, and ends every section with one clear next step.\n\nHappy to send the before/after and the 5 conversion fixes behind it. Worth a look?\n\n[Your name]",
+    "followUp": "Subject: Quick follow-up, Berkshire Hathaway Inc. homepage concept\n\nHi again, just floating this up. The concept keeps your content and brand, it only fixes structure: one promise up top, best sellers with clear prices, proof next to the offer, and a mobile tap-to-act button.\n\nWant me to send the one-page version?\n\n[Your name]"
+  },
+  "disclaimer": "Sample pitch generated from public homepage content. Verify every claim before sending."
+}

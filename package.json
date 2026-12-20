@@ -1,0 +1,1 @@
+{"description":"Turn a prospect's outdated website into a personalized redesign pitch.","name":"pitchmint","private":true,"scripts":{"samples":"node scripts/samples.js","test":"node scripts/test.js"},"version":"0.1.0"}

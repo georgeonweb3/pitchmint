@@ -1,0 +1,75 @@
+{
+  "brand": "Paul Graham",
+  "domain": "paulgraham.com",
+  "url": "https://www.paulgraham.com",
+  "source": "sample from public homepage fetched 2026-12-20 (live packs scrape via Context.dev)",
+  "generatedAt": "2026-12-20T22:54:18.865Z",
+  "analysis": {
+    "wordCount": 15,
+    "headings": [
+      "Paul Graham"
+    ],
+    "ctasFound": [],
+    "pricesFound": [],
+    "keywords": [
+      "paul",
+      "graham",
+      "essays",
+      "want",
+      "start",
+      "startup",
+      "funded",
+      "combinator"
+    ]
+  },
+  "opportunities": [
+    {
+      "n": 1,
+      "t": "Almost no selling copy above the fold",
+      "d": "Only about 15 words of main content. There is no clear promise, proof, or next step for a first-time visitor."
+    },
+    {
+      "n": 2,
+      "t": "No visible call to action",
+      "d": "No contact, booking, quote, or buy language was found in the main content. Interested visitors have nowhere obvious to go."
+    },
+    {
+      "n": 3,
+      "t": "Weak page structure for scanning and SEO",
+      "d": "Only 1 heading(s) detected. Search engines and busy humans both need a clear hierarchy."
+    },
+    {
+      "n": 4,
+      "t": "Trust signals are buried",
+      "d": "Reviews, guarantees, credentials, and contact details should sit next to the offer, not at the bottom of the page."
+    },
+    {
+      "n": 5,
+      "t": "Mobile-first layout is missing",
+      "d": "Most first visits are on a phone. The redesign leads with one promise, one proof point, and one tap-to-act button."
+    }
+  ],
+  "concept": {
+    "heroHeadline": "Paul Graham, made easy to buy from.",
+    "heroSub": "Everything Paul Graham does best, in one clear page: paul, graham, essays. No hunting, no clutter, one obvious next step.",
+    "primaryCta": "Get a quote",
+    "sections": [
+      "Hero: one promise + proof + CTA",
+      "Best sellers / core services with prices",
+      "Why choose us: trust, guarantee, reviews",
+      "How it works in 3 steps",
+      "FAQ + contact with tap-to-call"
+    ],
+    "palette": [
+      "#0B1220 ink",
+      "#F5C518 accent",
+      "#FFFFFF surface",
+      "#E8EDF5 muted"
+    ]
+  },
+  "emails": {
+    "intro": "Subject: I mocked up a new homepage for Paul Graham\n\nHi Paul Graham team,\n\nI redesign websites for businesses like yours. Instead of sending a generic pitch, I built a quick concept for paulgraham.com: a cleaner homepage that leads with your strongest offer (paul, graham, essays), puts prices and trust signals where buyers look, and ends every section with one clear next step.\n\nHappy to send the before/after and the 5 conversion fixes behind it. Worth a look?\n\n[Your name]",
+    "followUp": "Subject: Quick follow-up, Paul Graham homepage concept\n\nHi again, just floating this up. The concept keeps your content and brand, it only fixes structure: one promise up top, best sellers with clear prices, proof next to the offer, and a mobile tap-to-act button.\n\nWant me to send the one-page version?\n\n[Your name]"
+  },
+  "disclaimer": "Sample pitch generated from public homepage content. Verify every claim before sending."
+}

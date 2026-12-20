@@ -1,0 +1,61 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PitchMint — redesign pitches that open doors</title>
+<meta name="description" content="Paste a prospect's website. Get a personalized redesign pitch: homepage concept, 5 conversion fixes, white-label PDF, and outreach emails.">
+<style>
+:root{--ink:#0b1220;--accent:#f5c518;--muted:#e8edf5;--card:#111a2e}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;background:var(--ink);color:#fff}
+.wrap{max-width:1080px;margin:auto;padding:28px 20px 80px}nav{display:flex;justify-content:space-between;align-items:center}
+.logo{font-weight:900;font-size:24px}.logo span{color:var(--accent)}a{color:var(--accent)}
+.hero{padding:64px 0 36px}h1{font-size:clamp(38px,6vw,68px);line-height:1.02;margin:0 0 18px}
+.sub{font-size:20px;color:#c7d2e8;max-width:720px;line-height:1.5}
+form{display:flex;gap:10px;flex-wrap:wrap;margin:28px 0}input{flex:1;min-width:260px;padding:16px;border-radius:12px;border:1px solid #33415e;background:#0f1830;color:#fff;font-size:16px}
+button{padding:16px 24px;border:0;border-radius:12px;background:var(--accent);color:#111;font-weight:800;font-size:16px;cursor:pointer}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:28px 0}
+.card{background:var(--card);border:1px solid #22304f;border-radius:16px;padding:22px}.card h3{margin-top:0}
+.price{font-size:36px;font-weight:900}.founding{color:var(--accent);font-weight:700}
+#out{display:none;background:#fff;color:#111;border-radius:16px;padding:28px;margin-top:24px}
+#out pre{white-space:pre-wrap;background:#f3f5fa;padding:16px;border-radius:12px}
+.concept{background:var(--ink);color:#fff;border-radius:14px;padding:28px}.concept h2{font-size:34px;margin:0 0 10px}
+.cta{display:inline-block;background:var(--accent);color:#111;padding:12px 20px;border-radius:10px;font-weight:800}
+small{color:#93a4c4}@media print{body{background:#fff}nav,.hero,form,#pricing,#how{display:none}#out{display:block!important}}
+</style></head><body><div class="wrap">
+<nav><div class="logo">Pitch<span>Mint</span></div><div><a href="#samples">Samples</a> · <a href="#pricing">Pricing</a></div></nav>
+<section class="hero"><h1>Stop pitching redesigns cold.<br>Send the redesign.</h1>
+<p class="sub">Paste a prospect's website. PitchMint scrapes it with Context.dev and builds a personalized pitch pack: homepage concept, before/after story, 5 conversion fixes, white-label PDF, and intro + follow-up emails. Built for freelance designers, Framer/Webflow devs, and small agencies.</p>
+<form id="f"><input id="url" placeholder="prospect-website.com" required><button>Generate free sample pitch</button></form>
+<small>Free sample uses public homepage content only. Verify every claim before sending. No fake testimonials, ever.</small>
+<div id="out"></div></section>
+<section id="how"><h2>How it works</h2><div class="grid">
+<div class="card"><h3>1. Paste the URL</h3><p>Any outdated business homepage. PitchMint reads it via Context.dev scrape.</p></div>
+<div class="card"><h3>2. Get the pitch pack</h3><p>Homepage concept, 5 conversion opportunities, outreach emails, shareable page.</p></div>
+<div class="card"><h3>3. Send proof, not promises</h3><p>White-label PDF under your brand. Print or save as PDF from the pack.</p></div></div></section>
+<section id="samples"><h2>Sample pitches</h2><div class="grid" id="sampleGrid"></div></section>
+<section id="pricing"><h2>Pricing</h2><p class="founding">Founding pricing for the first 10 customers.</p><div class="grid">
+<div class="card"><h3>Starter</h3><div class="price">$49</div><p>5 pitch packs</p></div>
+<div class="card"><h3>Pro</h3><div class="price">$99</div><p>25 pitch packs · <s>$149</s> founding</p></div>
+<div class="card"><h3>Agency</h3><div class="price">$199</div><p>75 pitch packs · <s>$299</s> founding</p></div>
+<div class="card"><h3>Studio</h3><div class="price">$349</div><p>150 pitch packs · <s>$499</s> founding</p></div>
+</div><p>Checkout opens with founding cohort. Join by email: <a href="mailto:georgeterlumun3@gmail.com?subject=PitchMint%20founding">georgeterlumun3@gmail.com</a></p></section>
+<footer><small>PitchMint is a new product built Dec 2026 for Hackmas by Context.dev. Uses Context.dev scraping.</small></footer>
+</div><script>
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function render(p){
+ const o=document.getElementById("out");o.style.display="block";
+ o.innerHTML=`<h2>Pitch pack: ${esc(p.brand)}</h2><p>${esc(p.domain)} · source: ${esc(p.source)} · ${p.analysis.wordCount.toLocaleString()} words analyzed · keywords: ${esc(p.analysis.keywords.join(", "))}</p>
+ <div class="concept"><h2>${esc(p.concept.heroHeadline)}</h2><p>${esc(p.concept.heroSub)}</p><span class="cta">${esc(p.concept.primaryCta)}</span>
+ <p>${p.concept.sections.map(esc).join(" → ")}</p></div>
+ <h3>5 conversion opportunities</h3>${p.opportunities.map(x=>`<p><b>${x.n}. ${esc(x.t)}</b><br>${esc(x.d)}</p>`).join("")}
+ <h3>Intro email</h3><pre>${esc(p.emails.intro)}</pre><h3>Follow-up</h3><pre>${esc(p.emails.followUp)}</pre>
+ <button onclick="window.print()">Save white-label PDF</button><p><small>${esc(p.disclaimer)}</small></p>`;
+ o.scrollIntoView({behavior:"smooth"});
+}
+document.getElementById("f").onsubmit=async e=>{e.preventDefault();
+ const btn=e.target.querySelector("button");btn.textContent="Generating…";btn.disabled=true;
+ try{const r=await fetch("/api/generate",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({url:document.getElementById("url").value})});
+ const j=await r.json();if(!r.ok)throw new Error(j.error||r.status);render(j);}
+ catch(err){alert("Could not generate: "+err.message)}finally{btn.textContent="Generate free sample pitch";btn.disabled=false}};
+fetch("/samples.json").then(r=>r.json()).then(list=>{
+ document.getElementById("sampleGrid").innerHTML=list.map((p,i)=>`<div class="card"><h3>${esc(p.brand)}</h3><p>${esc(p.domain)} · ${p.analysis.wordCount.toLocaleString()} words · ${esc(p.analysis.keywords.slice(0,3).join(", "))}</p><button data-i="${i}">View sample pack</button></div>`).join("");
+ document.querySelectorAll("#sampleGrid button").forEach(b=>b.onclick=()=>render(list[b.dataset.i]));
+}).catch(()=>{});
+</script></body></html>
